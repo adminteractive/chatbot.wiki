@@ -23,11 +23,14 @@ Toivo emotsioonigrupid:
 * BOT: Tänud! {vaimustuses}
 
 ### Näita emotsiooni (IN CHANNEL: Owner, Member)
-Trigger: @toivo on {emotsioonigrupp}
-BOT: IF emotiongroup exist [random emotion from user callout {emotsioonigrupp}] ELSE "Olen vist emotsioonitu kivi ja ei tea, mis see tähendab :("
+* Trigger: @toivo on {emotsioonigrupp}
+* BOT: IF emotiongroup exist [random emotion from user callout {emotsioonigrupp}] ELSE "Olen vist emotsioonitu kivi ja ei tea, mis see tähendab :("
 
 ### Kustuta emotsioon (IN 1-1 CHAT: Owner)
-Trigger: "Kustuta emotsioon"
-BOT: "Millist ma jälle kustutama pean? [List of emotions as Thumbnailcards as Horizontal carousel layout with delete buttons]"
-USER: [Valib emotsiooni]
-BOT: "OK, kustutatud {kurb}"
+* Trigger: "Kustuta emotsioon"
+* BOT: "Millist ma jälle kustutama pean? [List of emotions as Thumbnailcards as Horizontal carousel layout with delete buttons]"
+* USER: [Valib emotsiooni]
+* BOT: "OK, kustutatud {kurb}"
+
+### Lisa emotsioon
+Kõikide Toivo vestluste node-des asendame {emotsioonigrupp} suvalise emotsiooniga sealt emotsioonigrupi seest
