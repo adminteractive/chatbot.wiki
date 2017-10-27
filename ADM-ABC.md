@@ -18,7 +18,7 @@ Proto: https://xd.adobe.com/view/6dd67a13-9b6a-44af-bb42-393ec441ea5a/screen/03b
 
 Proto:https://xd.adobe.com/view/6dd67a13-9b6a-44af-bb42-393ec441ea5a/screen/f7e9f24d-ad87-448e-a9aa-2a203eba2fba/Kustuta-ABC
 
-### Näita ABC (User, Owner)
+### Näita ABC (Member, Owner)
 Trigger: "Näita ADM abc-d"
 BOT: "Jep, siin nad on: [List of abc-s as Thumbnailcards as Horizontal carousel layout]"
 
