@@ -1,4 +1,4 @@
-https://github.com/adminteractive/chatbot/projects/1#card-5365519
+Card https://github.com/adminteractive/chatbot/projects/1#card-5365519
 
 Toivo hoiab, tuletab meelde ja näitab kõiki häid asju, mis ADMis teha saab või mis on meie kultuuri osa. 
 
