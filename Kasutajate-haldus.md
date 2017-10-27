@@ -1,6 +1,6 @@
 Card https://github.com/adminteractive/chatbot/projects/1#card-5365827
 
-Kaks kasutajatüüpi: Owner ja Member
+Kaks kasutajatüüpi: Owner ja Member. Ownereid saavad määrata teised ownerid ning memberid on kõik kes on ka vastama ruumi memberid.
 
 ### Lisa boss (Owner)
 * Trigger "Lisa boss"
