@@ -6,7 +6,7 @@ Kaks kasutajatüüpi: Owner ja Member
 * Trigger "Lisa boss"
 * BOT: "Kes mu uus boss on?"
 * USER: "@username"
-* BOT: "Selge, @username on mu uus boss"
+* BOT: "Selge, @username on mu uus boss *õnnelik*"
 
 ### Eemalda boss (Owner)
 * Trigger "Kustuta boss"
