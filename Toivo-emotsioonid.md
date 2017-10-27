@@ -19,7 +19,7 @@ Toivo emotsioonigrupid:
 * USER: [Valib emotsioonigrupi]
 * BOT: Mis ma peaksin ütlema kui olen [user selected emotiongroup]?
 * USER: [sisestab emotsiooni]
-* BOT: Äge :) 
+* BOT: Äge
 * BOT: Tänud! {vaimustuses}
 
 ### Näita emotsiooni (IN CHANNEL: Owner, Member)
