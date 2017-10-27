@@ -19,3 +19,9 @@ Projekti eesmärk on luua ADM-i uus tiimikaaslane, kelle ülesandeks on teha kõ
 * Microsoft Bot Framework: https://dev.botframework.com/
 * The conversation designer’s handbook https://medium.com/labworks-io/the-conversation-designers-handbook-or-how-to-design-chatbots-google-home-actions-and-alexa-17ebb87b332c
 
+### Git workflow
+
+1. Select card from projects
+2. Drag it into inprogress column and create a issue
+3. Follow the example in this link: https://www.atlassian.com/git/tutorials/comparing-workflows/gitflow-workflow
+
