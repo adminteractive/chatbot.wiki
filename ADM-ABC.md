@@ -25,4 +25,4 @@ BOT: "Jep, siin nad on: [List of abc-s as Thumbnailcards as Horizontal carousel 
 Proto: https://xd.adobe.com/view/6dd67a13-9b6a-44af-bb42-393ec441ea5a/screen/c814a412-d337-4f5b-8a14-df45f6451d35/N-ita-ABC-d/
 
 ### Post ABC (TO:ADM>General)
-Postitab korra nädalas kanalisse suvalise ABC. "Kas sa teadsid, et *random ABC*?"
+Postitab korra nädalas kanalisse suvalise ABC. "Kas sa teadsid, et [random ABC]?"
