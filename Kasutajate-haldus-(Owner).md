@@ -1,4 +1,3 @@
-## Kasutajate haldus (Owner)
 Kaks kasutajatüüpi: Owner ja Member
 
 ### Lisa boss (Owner)
