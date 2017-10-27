@@ -12,3 +12,9 @@ Projekti eesmärk on luua ADM-i uus tiimikaaslane, kelle ülesandeks on teha kõ
 * Mida ta kõige rohkem maailmas armastab: Sarkasm ja must huumor
 * Mida ta kardab: Matrix on päris
 * Iseloom: Introvert, Entusiastlik, Aktiivne, Abivalmis, Natuke sarkastiline
+
+## Kasulikku materjale
+* Microsoft Teamsi botid: https://msdn.microsoft.com/en-us/microsoft-teams/bots
+* Microsoft Bot Framework: https://dev.botframework.com/
+* The conversation designer’s handbook https://medium.com/labworks-io/the-conversation-designers-handbook-or-how-to-design-chatbots-google-home-actions-and-alexa-17ebb87b332c
+
